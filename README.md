@@ -1,5 +1,9 @@
 # ⚡ FitForge
 
+<p align="center">
+  <img src="docs/images/splash-screen.jpg" alt="FitForge splash screen" width="260">
+</p>
+
 <h3 align="center">Forge Your Ultimate Self</h3>
 
 <p align="center">
@@ -33,6 +37,19 @@ The application is designed around a **local-first tracking model**: profile inf
 
 ## 📱 App Preview
 
+<p align="center">
+  <img src="docs/images/dashboard-overview.jpg" alt="FitForge dashboard overview" width="31%">
+  <img src="docs/images/progress-calendar.jpg" alt="FitForge progress calendar" width="31%">
+  <img src="docs/images/monthly-progress.jpg" alt="FitForge monthly progress summary" width="31%">
+</p>
+<p align="center"><sub>Dashboard · Daily progress calendar · Monthly aggregate summary</sub></p>
+
+<p align="center">
+  <img src="docs/images/nutrition-fuel.jpg" alt="FitForge nutrition and meal photo logging" width="31%">
+  <img src="docs/images/recovery-assessment.jpg" alt="FitForge recovery assessment" width="31%">
+</p>
+<p align="center"><sub>Fuel and macro tracking · Recovery assessment and adaptive recommendations</sub></p>
+
 ---
 
 ## ✨ Core Features
@@ -50,12 +67,18 @@ The application is designed around a **local-first tracking model**: profile inf
 | **Backup & restore** | Exports and imports app records as a JSON backup string. |
 
 ### Training
+<p align="center"><img src="docs/images/dashboard-overview.jpg" alt="Dashboard with training overview" width="420"></p>
+
 The training flow records an exercise name, load, repetitions and perceived exertion (RPE). The app calculates an estimated one-repetition maximum (e1RM) and uses recorded e1RM points to estimate the next-session trend.
 
 ### Recovery
+<p align="center"><img src="docs/images/recovery-assessment.jpg" alt="Recovery inputs and readiness output" width="420"></p>
+
 Daily inputs include sleep duration, muscle soreness, nervous fatigue and water intake. The local analytics engine turns those inputs into a percentage, readiness label, suggested volume multiplier and safety precautions.
 
 ### Nutrition
+<p align="center"><img src="docs/images/nutrition-fuel.jpg" alt="Fuel screen with macro balance and AI meal analyzer" width="420"></p>
+
 Users can enter food manually, select quick-log foods, or upload a meal image. The app maintains daily calorie and macro totals against targets calculated from the profile and fitness goal.
 
 ---
@@ -207,7 +230,7 @@ flowchart TD
 ## 🏗️ Architecture
 
 <p align="center">
-  <img src="architecture.svg" alt="FitForge app architecture diagram" width="100%">
+  <img src="docs/architecture.svg" alt="FitForge app architecture diagram" width="100%">
 </p>
 
 | Layer | Responsibility | Main implementation |
