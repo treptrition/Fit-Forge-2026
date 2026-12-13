@@ -83,6 +83,52 @@ Users can enter food manually, select quick-log foods, or upload a meal image. T
 
 ---
 
+
+## 🔄 End-to-End Data Flow
+
+```mermaid
+flowchart TD
+    A[User profile and daily inputs] --> B[Jetpack Compose screens]
+    B --> C{Feature}
+    C --> D[Train: exercise, weight, reps, RPE]
+    C --> E[Recover: sleep, soreness, fatigue, hydration]
+    C --> F[Fuel: food and meal image]
+    D --> G[Epley e1RM]
+    G --> H[Least-squares strength forecast]
+    E --> I[Weighted recovery score]
+    F --> J[Macro and calorie totals]
+    F --> K[Gemini meal-image analysis]
+    B --> L[Gemini workout / diet plan request]
+    H --> M[LocalDataStore]
+    I --> M
+    J --> M
+    K --> M
+    L --> N[AI recommendations cache]
+    M --> O[Daily and monthly summaries]
+    N --> P[Dashboard and plan views]
+    O --> P
+```
+
+## 🏗️ Architecture
+
+<p align="center">
+  <img src="docs/architecture.svg" alt="FitForge app architecture diagram" width="100%">
+</p>
+
+| Layer | Responsibility | Main implementation |
+|---|---|---|
+| UI | Screens, state and interaction | Jetpack Compose in `MainActivity.kt` |
+| Analytics | e1RM, strength forecast and recovery scoring | `analytics/LocalPredictiveEngine.kt` |
+| Persistence | Local profile and fitness records | `data/LocalDataStore.kt` |
+| AI / network | Gemini prompts, image request and response parsing | `api/GeminiClient.kt` |
+| Notifications | Supplement reminder receiver and scheduling | `AlarmReceiver.kt` and notification helpers |
+
+**Local persistence:** `LocalDataStore` uses Android `SharedPreferences` and JSON serialization to store profile, workout, recovery, food, AI recommendation and daily-progress data. This allows core logs and local analytics to work without a continuous network connection.
+
+**AI connectivity:** Gemini calls use OkHttp, JSON request/response handling and Kotlin coroutines. Network-dependent AI features need connectivity and a configured key.
+
+---
+
 ## 🧠 How the Algorithms Work
 
 ### 1. Strength estimate — Epley formula
@@ -202,50 +248,6 @@ AI requests use the Gemini `generateContent` endpoint through an OkHttp client o
 
 ---
 
-## 🔄 End-to-End Data Flow
-
-```mermaid
-flowchart TD
-    A[User profile and daily inputs] --> B[Jetpack Compose screens]
-    B --> C{Feature}
-    C --> D[Train: exercise, weight, reps, RPE]
-    C --> E[Recover: sleep, soreness, fatigue, hydration]
-    C --> F[Fuel: food and meal image]
-    D --> G[Epley e1RM]
-    G --> H[Least-squares strength forecast]
-    E --> I[Weighted recovery score]
-    F --> J[Macro and calorie totals]
-    F --> K[Gemini meal-image analysis]
-    B --> L[Gemini workout / diet plan request]
-    H --> M[LocalDataStore]
-    I --> M
-    J --> M
-    K --> M
-    L --> N[AI recommendations cache]
-    M --> O[Daily and monthly summaries]
-    N --> P[Dashboard and plan views]
-    O --> P
-```
-
-## 🏗️ Architecture
-
-<p align="center">
-  <img src="docs/architecture.svg" alt="FitForge app architecture diagram" width="100%">
-</p>
-
-| Layer | Responsibility | Main implementation |
-|---|---|---|
-| UI | Screens, state and interaction | Jetpack Compose in `MainActivity.kt` |
-| Analytics | e1RM, strength forecast and recovery scoring | `analytics/LocalPredictiveEngine.kt` |
-| Persistence | Local profile and fitness records | `data/LocalDataStore.kt` |
-| AI / network | Gemini prompts, image request and response parsing | `api/GeminiClient.kt` |
-| Notifications | Supplement reminder receiver and scheduling | `AlarmReceiver.kt` and notification helpers |
-
-**Local persistence:** `LocalDataStore` uses Android `SharedPreferences` and JSON serialization to store profile, workout, recovery, food, AI recommendation and daily-progress data. This allows core logs and local analytics to work without a continuous network connection.
-
-**AI connectivity:** Gemini calls use OkHttp, JSON request/response handling and Kotlin coroutines. Network-dependent AI features need connectivity and a configured key.
-
----
 
 ## 🧰 Technology Stack
 
