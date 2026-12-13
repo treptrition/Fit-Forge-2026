@@ -1,7 +1,7 @@
 # ⚡ FitForge
 
 <p align="center">
-  <img src="docs/images/splash-screen.jpg" alt="FitForge splash screen" width="260">
+  <img src="docs/images/readme-banner.jpg" alt="FitForge horizontal banner" width="100%">
 </p>
 
 <h3 align="center">Forge Your Ultimate Self</h3>
