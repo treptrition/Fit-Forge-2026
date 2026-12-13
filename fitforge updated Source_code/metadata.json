@@ -1,0 +1,6 @@
+{
+  "name": "FitForge",
+  "description": "Track weightlifting progress and recover metrics with local on-device predictive analytics and AI-driven personalized training and diet recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
