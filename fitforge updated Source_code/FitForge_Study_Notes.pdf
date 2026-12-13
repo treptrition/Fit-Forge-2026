@@ -1,0 +1,767 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 8271 >>
+stream
+0.080 0.110 0.160 rg
+46.00 712.00 503.00 94.00 re f
+0.720 0.940 0.270 rg
+46.00 712.00 6.00 94.00 re f
+1.000 1.000 1.000 rg
+BT /F2 20.0 Tf 1 0 0 1 64.00 778.00 Tm (FitForge -- Technical Study Notes) Tj ET
+0.720 0.940 0.270 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 758.00 Tm (Architecture, Framework, Core Algorithms, APIs, JSON & Base64 Explained Simply) Tj ET
+0.760 0.800 0.860 rg
+BT /F1 8.5 Tf 1 0 0 1 64.00 734.00 Tm (Platform: Android \(Kotlin + Jetpack Compose\) | Target SDK 36 | Offline-First + Gemini AI) Tj ET
+0.420 0.680 0.060 rg
+46.00 682.00 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 686.00 Tm (1. How FitForge Works \(The Big Picture\)) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 677.00 m 549.00 677.00 l S
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 663.00 Tm (FitForge is designed as an offline-first + cloud-AI hybrid Android app. That means 100% of your daily workout) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 649.37 Tm (logging, calorie math, recovery scoring, strength predictions, and calendar history work directly on your phone) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 635.74 Tm (with zero internet required. Cloud AI \(Google Gemini\) is only contacted on demand when you tap a button to) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 622.10 Tm (generate a workout plan, generate a diet plan, or scan a meal photo.) Tj ET
+0.940 0.980 0.900 rg
+0.830 0.860 0.900 RG
+0.50 w
+46.00 511.47 503.00 101.00 re B
+0.420 0.680 0.060 rg
+46.00 511.47 4.00 101.00 re f
+0.080 0.110 0.160 rg
+BT /F2 10.0 Tf 1 0 0 1 60.00 592.47 Tm (End-to-End Flow \(From Tap to Storage & Screen\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 577.47 Tm (1. Onboarding collects age, weight, height, sex, athletic goal, diet style, and equipment.) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 564.47 Tm (2. MainActivity holds live UI state \(selected tab, today's logs, recovery %, macro targets\).) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 551.47 Tm (3. LocalPredictiveEngine runs math formulas locally \(1RM, linear regression, recovery score\).) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 538.47 Tm (4. LocalDataStore converts objects into JSON text and saves them in Android SharedPreferences.) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 525.47 Tm (5. GeminiClient sends HTTPS REST requests \(and Base64 meal photos\) to Gemini when AI is requested.) Tj ET
+0.420 0.680 0.060 rg
+46.00 489.47 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 493.47 Tm (2. Framework, Tech Stack & Project Structure) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 484.47 m 549.00 484.47 l S
+0.080 0.110 0.160 rg
+46.00 454.47 503.00 22.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 53.00 461.47 Tm (Layer) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 148.57 461.47 Tm (Technology / Library) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 299.47 461.47 Tm (Simple Explanation) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 430.67 503.00 23.80 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 439.47 Tm (Language) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 439.47 Tm (Kotlin) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 439.47 Tm (Modern, null-safe Android programming language.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 395.07 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 415.67 Tm (UI Framework) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 415.67 Tm (Jetpack Compose + Material 3) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 415.67 Tm (Declarative UI: screens are Kotlin functions \(@Composable\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 403.87 Tm (that automatically redraw when state changes.) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 359.47 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 380.07 Tm (Custom Charts) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 380.07 Tm (Compose Canvas) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 380.07 Tm (Draws the e1RM Strength Curve and dashed forecast line) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 368.27 Tm (directly using X/Y pixel coordinates.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 323.87 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 344.47 Tm (Async / Threads) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 344.47 Tm (Kotlin Coroutines \(Dispatchers.IO\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 344.47 Tm (Runs slow network/disk work in the background so) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 332.67 Tm (animations and scrolling stay smooth.) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 288.27 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 308.87 Tm (Networking) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 308.87 Tm (OkHttp + org.json) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 308.87 Tm (Sends HTTPS POST requests with JSON bodies to the) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 297.07 Tm (Gemini REST API and parses JSON responses.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 252.67 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 273.27 Tm (Local Storage) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 273.27 Tm (SharedPreferences + JSON) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 273.27 Tm (Stores user profile, workouts, meals, recovery, and calendar) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 261.47 Tm (history locally as JSON strings.) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 217.07 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 237.67 Tm (Notifications) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 237.67 Tm (AlarmManager +) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 225.87 Tm (BroadcastReceiver) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 237.67 Tm (Schedules daily repeating supplement reminders even when) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 225.87 Tm (the app is closed.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 181.47 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 202.07 Tm (Secrets Safety) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 202.07 Tm (Secrets Gradle Plugin) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 148.57 190.27 Tm (\(BuildConfig\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 202.07 Tm (Injects GEMINI_API_KEY from .env at compile time instead) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 299.47 190.27 Tm (of hardcoding secrets in code.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 167.47 Tm (Key Source Files in the Codebase) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 153.47 Tm (- MainActivity.kt: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 137.01 153.47 Tm (App entry point, 5-tab navigation \(Dashboard, Train, Recover, Fuel, Profile\), BMR/macro math,) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 140.17 Tm (Track Progress calendar, midnight clock loop, and UI composables.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 124.37 Tm (- LocalDataStore.kt: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 151.15 124.37 Tm (Reads/writes JSON strings in SharedPreferences, archives daily summaries, and) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 111.07 Tm (exports/imports full app backups.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 95.27 Tm (- LocalPredictiveEngine.kt: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 184.33 95.27 Tm (Pure Kotlin math engine for Epley 1RM, Least-Squares Linear Regression, and the) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 81.97 Tm (100-point Recovery & Readiness score.) Tj ET
+0.830 0.860 0.900 RG 0.50 w 46.00 36.00 m 549.00 36.00 l S
+0.420 0.460 0.520 rg BT /F1 8.5 Tf 1 0 0 1 46.00 24.00 Tm (FitForge Technical Architecture & Study Guide) Tj ET
+0.420 0.460 0.520 rg BT /F2 8.5 Tf 1 0 0 1 494.00 24.00 Tm (Page 1 of 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 7364 >>
+stream
+0.420 0.460 0.520 rg
+BT /F2 8.5 Tf 1 0 0 1 46.00 812.00 Tm (FitForge Android -- Complete Technical Study Notes) Tj ET
+0.830 0.860 0.900 RG
+0.50 w 46.00 806.00 m 549.00 806.00 l S
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 784.00 Tm (- GeminiClient.kt: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 139.73 784.00 Tm (Handles all HTTPS API calls to Gemini \(workout plan, diet plan, and Base64 meal image) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 770.70 Tm (analyzer\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 754.90 Tm (- AlarmReceiver.kt: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 147.90 754.90 Tm (Listens for scheduled Android alarms and fires supplement reminder notifications.) Tj ET
+0.420 0.680 0.060 rg
+46.00 727.10 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 731.10 Tm (3. Technical Fundamentals Explained Simply \(JSON, Base64, APIs & More\)) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 722.10 m 549.00 722.10 l S
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 708.10 Tm (If you are presenting or studying this project, interviewers and teachers often ask how underlying technologies like) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 694.47 Tm (JSON, Base64, REST APIs, Coroutines, and Compose state actually work. Here is each concept in plain English.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 672.84 Tm (3.1 What is JSON & How Does FitForge Use It?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 658.84 Tm (JSON \(JavaScript Object Notation\) is a lightweight, human-readable text format for storing and sending structured) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 645.20 Tm (data using key-value pairs { "key": value } and lists [ ... ]. Computers love JSON because any language \(Kotlin,) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 631.57 Tm (Python, JS\) can easily turn objects into JSON text \(Serialization\) and turn JSON text back into objects) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 617.94 Tm (\(Deserialization\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 600.31 Tm (- Local Storage: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 132.67 600.31 Tm (Android SharedPreferences only stores simple types \(String, Int, Boolean\). FitForge converts) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 587.01 Tm (lists of workouts, meals, and calendar days into JSONArray strings using JSONObject and stores them locally.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 571.21 Tm (- API Communication: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 160.92 571.21 Tm (When talking to Gemini, FitForge packs the prompt and image into a JSON request) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 557.91 Tm (body, and Gemini replies with a JSON object containing candidates -> content -> parts -> text.) Tj ET
+0.940 0.950 0.970 rg
+0.830 0.860 0.900 RG
+0.60 w
+46.00 437.61 503.00 112.50 re B
+0.050 0.450 0.620 rg
+BT /F2 8.5 Tf 1 0 0 1 55.00 532.11 Tm (Example: How a FoodLog & AI MealAnalysis Look as JSON) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 518.61 Tm ({) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 507.11 Tm ("name": "Paneer Tikka Bowl",) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 495.61 Tm ("calories": 480,) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 484.11 Tm ("protein": 32,) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 472.61 Tm ("carbs": 40,) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 461.11 Tm ("fat": 18) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 449.61 Tm (}) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 423.61 Tm (3.2 What is Base64 & Why Do Meal Photos Need It?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 409.61 Tm (A camera photo in memory is an Android Bitmap made of raw binary bytes \(0s and 1s\). However, JSON is a) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 395.98 Tm (pure-text format -- you cannot safely paste raw binary bytes inside quotes in a JSON file because special bytes) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 382.34 Tm (like 0x00 or quotes would break the JSON.) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 364.71 Tm (Base64 solves this by translating every 3 bytes \(24 bits\) of binary image data into 4 safe ASCII text characters) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 351.08 Tm (\(using A-Z, a-z, 0-9, +, /\). It makes the payload ~33% larger, which is why FitForge first compresses the photo as) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 337.45 Tm (a 70%-quality JPEG before Base64-encoding it.) Tj ET
+0.940 0.950 0.970 rg
+0.830 0.860 0.900 RG
+0.60 w
+46.00 215.32 503.00 112.50 re B
+0.050 0.450 0.620 rg
+BT /F2 8.5 Tf 1 0 0 1 55.00 309.82 Tm (Step-by-Step Photo-to-Base64 Pipeline \(GeminiClient.kt\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 296.32 Tm (1. User takes a photo -> Android returns a Bitmap object in memory.) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 284.82 Tm (2. bitmap.compress\(JPEG, 70, outputStream\) shrinks file size.) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 273.32 Tm (3. Base64.encodeToString\(bytes, Base64.NO_WRAP\) -> "/9j/4AAQSkZJRgABAQ...") Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 261.82 Tm (4. Text string is placed inside JSON: { "inlineData": { "mimeType": "image/jpeg", "data": "...") Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 250.32 Tm (} }) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 238.82 Tm (5. Sent over HTTPS POST to Gemini Vision -> Gemini decodes Base64 back into an image and) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 227.32 Tm (analyzes it.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 201.32 Tm (3.3 How REST APIs & HTTPS Requests Work \(OkHttp\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 187.32 Tm (An API \(Application Programming Interface\) lets two programs talk over the internet. FitForge uses a REST API) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 173.68 Tm (over HTTPS via the OkHttp library:) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 156.05 Tm (- Endpoint URL: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 133.18 156.05 Tm (https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?k) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 142.75 Tm (ey=API_KEY) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 126.95 Tm (- HTTP Method \(POST\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 166.89 126.95 Tm (Used instead of GET because FitForge is sending a large JSON payload \(prompts and) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 113.65 Tm (Base64 image data\) in the request body.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 97.85 Tm (- Headers: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 106.57 97.85 Tm (Content-Type: application/json tells Google's servers how to read the incoming data.) Tj ET
+0.830 0.860 0.900 RG 0.50 w 46.00 36.00 m 549.00 36.00 l S
+0.420 0.460 0.520 rg BT /F1 8.5 Tf 1 0 0 1 46.00 24.00 Tm (FitForge Technical Architecture & Study Guide) Tj ET
+0.420 0.460 0.520 rg BT /F2 8.5 Tf 1 0 0 1 494.00 24.00 Tm (Page 2 of 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6894 >>
+stream
+0.420 0.460 0.520 rg
+BT /F2 8.5 Tf 1 0 0 1 46.00 812.00 Tm (FitForge Android -- Complete Technical Study Notes) Tj ET
+0.830 0.860 0.900 RG
+0.50 w 46.00 806.00 m 549.00 806.00 l S
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 784.00 Tm (- Response Handling: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 159.30 784.00 Tm (Server returns HTTP 200 OK with JSON, or an error code \(like 401 Invalid Key / 429) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 770.70 Tm (Rate Limit\). FitForge checks response.isSuccessful before parsing.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 750.90 Tm (3.4 Declarative UI, State & Recomposition \(Jetpack Compose\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 736.90 Tm (In older Android apps \(XML\), you manually found views by ID and mutated them \(textView.setText\(...\)\). In Jetpack) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 723.27 Tm (Compose, UI is declarative: UI = f\(State\). Whenever a Compose state variable \(mutableStateOf /) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 709.64 Tm (mutableStateListOf\) changes, Compose automatically re-runs only the affected UI functions -- this process is) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 696.00 Tm (called Recomposition.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 678.37 Tm (- remember { ... }: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 139.20 678.37 Tm (Caches objects or expensive lists across recompositions so they are not recreated 60 times a) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 665.07 Tm (second.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 649.27 Tm (- LaunchedEffect: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 141.35 649.27 Tm (Safely launches a coroutine tied to a screen's lifecycle \(used for the 10-second midnight clock) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 635.97 Tm (monitor\).) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 616.17 Tm (3.5 Threads & Coroutines \(Dispatchers.IO vs Main Thread\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 602.17 Tm (Android draws the screen on a single Main \(UI\) Thread. If you run a 3-second network request on the Main) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 588.54 Tm (Thread, the app freezes and Android throws a NetworkOnMainThreadException. Kotlin Coroutines solve this) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 574.91 Tm (cleanly: suspend functions switch to withContext\(Dispatchers.IO\) for network/disk work, then automatically hop) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 561.28 Tm (back to the Main Thread to update UI state.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 539.64 Tm (3.6 Secrets Management \(BuildConfig & .env\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 525.64 Tm (Never hardcode API keys directly in Kotlin code -- anyone decompiling an APK or viewing GitHub could steal) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 512.01 Tm (them. The Secrets Gradle Plugin reads GEMINI_API_KEY from a local .env file during build and auto-generates) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 498.38 Tm (BuildConfig.GEMINI_API_KEY.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 476.75 Tm (3.7 Android AlarmManager & BroadcastReceiver) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 462.75 Tm (When the app is closed, regular timers stop. FitForge registers a PendingIntent \(a wrapped action\) with Android's) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 449.12 Tm (system-level AlarmManager. At the scheduled hour/minute each day, Android wakes up) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 435.48 Tm (AlarmReceiver.onReceive\(\) even if the app isn't running, which displays the supplement notification.) Tj ET
+0.420 0.680 0.060 rg
+46.00 405.85 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 409.85 Tm (4. Core Algorithms & Math Formulas \(The Brain\)) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 400.85 m 549.00 400.85 l S
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 382.85 Tm (4.1 Strength Estimation: Epley 1-Rep Max \(e1RM\) Formula) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 368.85 Tm (How do you compare 80 kg for 8 reps against 95 kg for 3 reps? FitForge normalizes every logged set into an) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 355.22 Tm (Equivalent 1-Rep Max using the industry-standard Epley formula:) Tj ET
+0.940 0.950 0.970 rg
+0.830 0.860 0.900 RG
+0.60 w
+46.00 267.59 503.00 78.00 re B
+0.050 0.450 0.620 rg
+BT /F2 8.5 Tf 1 0 0 1 55.00 327.59 Tm (Epley Formula \(LocalPredictiveEngine.kt\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 314.09 Tm (If Reps == 1:   e1RM = Weight) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 302.59 Tm (If Reps >  1:   e1RM = Weight * \(1.0 + Reps / 30.0\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 291.09 Tm () Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 279.59 Tm (Example: 80 kg x 8 reps -> 80 * \(1 + 8/30\) = 101.33 kg e1RM) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 253.59 Tm (4.2 Strength Forecasting: Least-Squares Linear Regression) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 239.59 Tm (Once at least 2 sessions are logged for Bench Press, Back Squat, Deadlift, or Overhead Press, FitForge fits the) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 225.96 Tm (best straight line \(y = m*x + b\) through your e1RM history, where x is the workout number \(0, 1, 2...\) and y is) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 212.32 Tm (e1RM in kg.) Tj ET
+0.940 0.950 0.970 rg
+0.830 0.860 0.900 RG
+0.60 w
+46.00 101.69 503.00 101.00 re B
+0.050 0.450 0.620 rg
+BT /F2 8.5 Tf 1 0 0 1 55.00 184.69 Tm (Linear Regression Formulas \(LocalPredictiveEngine.kt\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 171.19 Tm (slope \(m\)      = \(sumXY - sumX * meanY\) / \(sumXX - sumX * meanX\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 159.69 Tm (intercept \(b\)  = meanY - slope * meanX) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 148.19 Tm (nextSession1RM = max\(0, slope * \(latestX + 1\) + intercept\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 136.69 Tm (weeklyGainRate = slope * 3.0   \(assumes ~3 sessions per week\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 125.19 Tm () Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 113.69 Tm (Trend Logic:  slope > 0.1 -> "UP" | slope < -0.1 -> "DOWN" | else -> "FLAT") Tj ET
+0.830 0.860 0.900 RG 0.50 w 46.00 36.00 m 549.00 36.00 l S
+0.420 0.460 0.520 rg BT /F1 8.5 Tf 1 0 0 1 46.00 24.00 Tm (FitForge Technical Architecture & Study Guide) Tj ET
+0.420 0.460 0.520 rg BT /F2 8.5 Tf 1 0 0 1 494.00 24.00 Tm (Page 3 of 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 8112 >>
+stream
+0.420 0.460 0.520 rg
+BT /F2 8.5 Tf 1 0 0 1 46.00 812.00 Tm (FitForge Android -- Complete Technical Study Notes) Tj ET
+0.830 0.860 0.900 RG
+0.50 w 46.00 806.00 m 549.00 806.00 l S
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 780.00 Tm (4.3 Recovery & Readiness Scoring \(100-Point Weighted Model\)) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 766.00 Tm (FitForge computes your daily recovery percentage \(0% to 100%\) from 4 weighted physiological inputs:) Tj ET
+0.080 0.110 0.160 rg
+46.00 732.37 503.00 22.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 53.00 739.37 Tm (Factor) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 173.72 739.37 Tm (Max Weight) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 254.20 739.37 Tm (Formula / Logic) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 708.57 503.00 23.80 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 717.37 Tm (Sleep Hours) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 173.72 717.37 Tm (45 points) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 254.20 717.37 Tm (Full 45 pts if >= 8.0 hours; otherwise \(sleepHours / 8.0\) * 45) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 684.77 503.00 23.80 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 693.57 Tm (Muscle Soreness) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 173.72 693.57 Tm (25 points) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 254.20 693.57 Tm (Scale 1 \(fresh\) to 10 \(severe\): \(\(10 - soreness\) / 9.0\) * 25) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 660.97 503.00 23.80 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 669.77 Tm (CNS / Nervous Fatigue) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 173.72 669.77 Tm (20 points) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 254.20 669.77 Tm (Scale 1 \(alert\) to 10 \(exhausted\): \(\(10 - fatigue\) / 9.0\) * 20) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 637.17 503.00 23.80 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 645.97 Tm (Hydration) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 173.72 645.97 Tm (10 points) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 254.20 645.97 Tm (Full 10 pts if >= 3.0 L; otherwise \(hydrationLiters / 3.0\) * 10) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 627.17 Tm (- 85-100% \(PEAK\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 143.54 627.17 Tm (Volume multiplier 1.15x \(+10-15% volume or PR attempts\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 611.37 Tm (- 65-84% \(OPTIMAL\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 154.95 611.37 Tm (Volume multiplier 1.00x \(proceed with planned progressive overload\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 595.57 Tm (- 45-64% \(FATIGUED\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 160.92 595.57 Tm (Volume multiplier 0.80x \(reduce volume 15-20%, cap RPE <= 8\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 579.77 Tm (- Below 45% \(DELOAD\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 169.62 579.77 Tm (Volume multiplier 0.50x \(active recovery, mobility, or rest day\).) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 563.97 Tm (- Safety Alerts: ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 127.77 563.97 Tm (Automatically triggers injury precautions if sleep < 6h, soreness >= 6, CNS fatigue >= 6, or) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 550.67 Tm (hydration < 2.0L.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 530.87 Tm (4.4 Nutrition & Calorie Engine \(Mifflin-St Jeor + TDEE\)) Tj ET
+0.940 0.950 0.970 rg
+0.830 0.860 0.900 RG
+0.60 w
+46.00 389.37 503.00 135.50 re B
+0.050 0.450 0.620 rg
+BT /F2 8.5 Tf 1 0 0 1 55.00 506.87 Tm (Calorie & Macro Calculation Pipeline \(MainActivity.kt\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 493.37 Tm (1. BMR = \(10 * weight_kg\) + \(6.25 * height_cm\) - \(5 * age\) + \(+5 male / -161 female\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 481.87 Tm (2. NEAT = BMR * activityMultiplier  \(1.15 sedentary -> 1.70 athlete\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 470.37 Tm (3. WorkoutBurn = \(weight_kg * 4.5 * trainingDays\) / 7) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 458.87 Tm (4. TDEE = NEAT + WorkoutBurn) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 447.37 Tm (5. Goal Target = TDEE * goalMultiplier:) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 435.87 Tm (fat_loss = 0.82 | recomposition = 0.96 | strength = 1.04 | lean_gain = 1.08) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 424.37 Tm (6. Protein\(g\) = weight_kg * \(1.4 to 1.6 + 0.05 * trainingDays\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 412.87 Tm (Fat\(g\)     = weight_kg * 0.8) Tj ET
+0.080 0.110 0.160 rg
+BT /F3 8.3 Tf 1 0 0 1 55.00 401.37 Tm (Carbs\(g\)   = \(CaloriesTarget - Protein*4 - Fat*9\) / 4) Tj ET
+0.420 0.680 0.060 rg
+46.00 367.37 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 371.37 Tm (5. Automation & Daily Lifecycle Features) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 362.37 m 549.00 362.37 l S
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 344.37 Tm (5.1 Midnight \(12:00 AM\) Auto-Reset & Calendar Archiving) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 330.37 Tm (A background coroutine checks the system clock every 10 seconds \(and also checks on app launch via) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.6 Tf 1 0 0 1 46.00 316.74 Tm (last_active_date\). When the date changes at 12:00 AM:) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 299.10 Tm (- Step 1 \(Archive\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 142.45 299.10 Tm (Calls dataStore.archiveDaySummary\(\) to sum up the finished day's calories, protein, carbs,) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 285.80 Tm (fat, recovery %, sleep hours, and completed exercises into DailyProgressSummary.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 270.00 Tm (- Step 2 \(Save History\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 165.84 270.00 Tm (Saves that summary into daily_progress_logs so it appears permanently in the) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 256.70 Tm (Dashboard -> Track Progress monthly calendar.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 240.90 Tm (- Step 3 \(Fresh Day\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 153.87 240.90 Tm (Updates currentDateStr to the new day, clearing today's food view and resetting the daily) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 227.60 Tm (supplement checklist.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 207.80 Tm (5.2 Gemini AI Integration Modes \(GeminiClient.kt\)) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 193.80 Tm (- Workout Plan \(temp 0.4\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 179.96 193.80 Tm (Feeds user profile + current recovery % + local analytics diagnostic into Gemini so) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 180.50 Tm (workouts adapt to fatigue.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 164.70 Tm (- Diet Plan \(temp 0.4\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 158.76 164.70 Tm (Feeds exact calorie/macro targets + dietary style \(Veg, Eggetarian, Non-Veg, Vegan\) to) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 151.40 Tm (build a structured 5-meal plan.) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 9.5 Tf 1 0 0 1 54.00 135.60 Tm (- Meal Photo AI \(temp 0.2\): ) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 181.59 135.60 Tm (Low temperature forces strict raw JSON output from a Base64-encoded food photo,) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.5 Tf 1 0 0 1 64.00 122.30 Tm (strips any ```json fences, and auto-logs calories & macros.) Tj ET
+0.830 0.860 0.900 RG 0.50 w 46.00 36.00 m 549.00 36.00 l S
+0.420 0.460 0.520 rg BT /F1 8.5 Tf 1 0 0 1 46.00 24.00 Tm (FitForge Technical Architecture & Study Guide) Tj ET
+0.420 0.460 0.520 rg BT /F2 8.5 Tf 1 0 0 1 494.00 24.00 Tm (Page 4 of 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 5501 >>
+stream
+0.420 0.460 0.520 rg
+BT /F2 8.5 Tf 1 0 0 1 46.00 812.00 Tm (FitForge Android -- Complete Technical Study Notes) Tj ET
+0.830 0.860 0.900 RG
+0.50 w 46.00 806.00 m 549.00 806.00 l S
+0.420 0.680 0.060 rg
+46.00 772.00 4.00 17.00 re f
+0.080 0.110 0.160 rg
+BT /F2 13.5 Tf 1 0 0 1 56.00 776.00 Tm (6. Quick Revision Cheat Sheet \(For Viva & Interviews\)) Tj ET
+0.830 0.860 0.900 RG
+0.80 w 46.00 767.00 m 549.00 767.00 l S
+0.940 0.980 0.900 rg
+0.830 0.860 0.900 RG
+0.50 w
+46.00 608.00 503.00 153.00 re B
+0.420 0.680 0.060 rg
+46.00 608.00 4.00 153.00 re f
+0.080 0.110 0.160 rg
+BT /F2 10.0 Tf 1 0 0 1 60.00 741.00 Tm (30-Second Pitch Summary) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 726.00 Tm (- Architecture: Single-activity Jetpack Compose app \(Kotlin + Material 3\) with clean separation across) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 713.00 Tm (LocalDataStore \(JSON persistence\), LocalPredictiveEngine \(on-device math\), GeminiClient \(OkHttp REST AI\),) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 700.00 Tm (and AlarmReceiver \(reminders\).) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 687.00 Tm (- Why Offline-First: Daily tracking, Mifflin-St Jeor macros, Epley 1RM, Linear Regression forecasting, and 100-pt) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 674.00 Tm (recovery scoring run locally without internet or login.) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 661.00 Tm (- How AI Vision Works: Camera Bitmap -> JPEG compression -> Base64 text -> HTTPS POST JSON to Gemini) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 648.00 Tm (3.5 Flash -> raw JSON parsed directly into FoodLog.) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 635.00 Tm (- Why JSON + SharedPreferences: Zero database boilerplate, instant offline reads/writes, and one-string JSON) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 9.2 Tf 1 0 0 1 60.00 622.00 Tm (backup export/import.) Tj ET
+0.050 0.450 0.620 rg
+BT /F2 11.0 Tf 1 0 0 1 46.00 594.00 Tm (Common Viva / Interview Q&A) Tj ET
+0.080 0.110 0.160 rg
+46.00 564.00 503.00 22.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 53.00 571.00 Tm (Question) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 224.02 571.00 Tm (Short, Crisp Answer) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 528.40 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 549.00 Tm (Why encode meal photos in) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 537.20 Tm (Base64?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 549.00 Tm (JSON only supports text, not raw binary bytes. Base64 safely converts JPEG) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 537.20 Tm (image bytes into ASCII text so it fits inside a JSON field \(inlineData.data\).) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 492.80 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 513.40 Tm (Why compress to 70% JPEG first?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 513.40 Tm (Base64 increases size by ~33%. Compressing first keeps the payload fast over) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 501.60 Tm (mobile data and prevents timeouts.) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 457.20 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 477.80 Tm (How do you prevent UI freezes) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 466.00 Tm (during API calls?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 477.80 Tm (GeminiClient uses Kotlin Coroutines with withContext\(Dispatchers.IO\), keeping) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 466.00 Tm (network I/O off Android's Main UI Thread.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 421.60 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 442.20 Tm (Why use Linear Regression for) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 430.40 Tm (strength?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 442.20 Tm (It computes a trend line \(slope\) across sessions, letting the app predict) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 430.40 Tm (next-session 1RM and detect plateaus or regressions automatically.) Tj ET
+1.000 1.000 1.000 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 386.00 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 406.60 Tm (How are API keys protected?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 406.60 Tm (Stored in .env and injected into BuildConfig via the Secrets Gradle Plugin) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 394.80 Tm (instead of hardcoding in Kotlin source files.) Tj ET
+0.950 0.970 0.980 rg
+0.830 0.860 0.900 RG
+0.40 w
+46.00 350.40 503.00 35.60 re B
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 371.00 Tm (How does midnight reset work if the) Tj ET
+0.080 0.110 0.160 rg
+BT /F2 8.6 Tf 1 0 0 1 53.00 359.20 Tm (app was closed?) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 371.00 Tm (On launch, MainActivity compares saved last_active_date with today's date and) Tj ET
+0.140 0.160 0.200 rg
+BT /F1 8.6 Tf 1 0 0 1 224.02 359.20 Tm (archives any completed prior day before resetting today's view.) Tj ET
+0.830 0.860 0.900 RG 0.50 w 46.00 36.00 m 549.00 36.00 l S
+0.420 0.460 0.520 rg BT /F1 8.5 Tf 1 0 0 1 46.00 24.00 Tm (FitForge Technical Architecture & Study Guide) Tj ET
+0.420 0.460 0.520 rg BT /F2 8.5 Tf 1 0 0 1 494.00 24.00 Tm (Page 5 of 5) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000442 00000 n 
+0000008765 00000 n 
+0000008911 00000 n 
+0000016327 00000 n 
+0000016473 00000 n 
+0000023420 00000 n 
+0000023568 00000 n 
+0000031733 00000 n 
+0000031881 00000 n 
+0000037435 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+37583
+%%EOF
